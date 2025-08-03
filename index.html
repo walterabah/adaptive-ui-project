@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adaptive UI Demo</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+      background-color: white;
+      color: black;
+    }
+    #message {
+      font-size: 1.5em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Adaptive UI</h1>
+  <p id="message"></p>
+
+  <script>
+    const hour = new Date().getHours();
+    const msgEl = document.getElementById("message");
+
+    if (hour < 12) {
+      document.body.style.backgroundColor = "#f0f8ff";
+      msgEl.textContent = "Good Morning, Walter!";
+    } else if (hour < 18) {
+      document.body.style.backgroundColor = "#ffe4b5";
+      msgEl.textContent = "Good Afternoon, Walter!";
+    } else {
+      document.body.style.backgroundColor = "#2f4f4f";
+      document.body.style.color = "white";
+      msgEl.textContent = "Good Evening, Walter!";
+    }
+  </script>
+</body>
+</html>
